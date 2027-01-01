@@ -84,7 +84,7 @@ export function FinalCTA() {
                     <span className="block text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
                       {label}
                     </span>
-                    <span className="mt-1 block wrap-anywhere font-display text-lg font-medium text-foreground">
+                    <span className="mt-1 block wrap-anywhere font-display text-base sm:text-lg font-medium text-foreground">
                       {value || "Details coming soon"}
                     </span>
                     {href ? (
@@ -94,7 +94,7 @@ export function FinalCTA() {
                   {href ? (
                     <ArrowUpRight
                       aria-hidden="true"
-                      className="size-5 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-cyan"
+                      className="hidden size-5 shrink-0 text-muted-foreground transition-all sm:block group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-cyan"
                     />
                   ) : null}
                 </>
