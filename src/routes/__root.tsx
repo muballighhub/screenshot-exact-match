@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: siteConfig.title },
       { name: "description", content: siteConfig.description },
       { name: "author", content: siteConfig.name },
-      { name: "theme-color", content: "#080D18" },
+      { name: "theme-color", content: "#F8FAFC" },
       { property: "og:title", content: siteConfig.title },
       { property: "og:description", content: siteConfig.description },
       { property: "og:type", content: "website" },
@@ -94,7 +94,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap",
       },
       {
         rel: "stylesheet",

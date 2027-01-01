@@ -1,8 +1,12 @@
+import { Mail } from "lucide-react";
 import { Logo } from "@/components/Logo";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { siteConfig } from "@/config/siteConfig";
-import { contactEmail, contactWhatsApp, mailtoUrl, whatsappUrl } from "@/lib/contact";
+import { mailtoUrl, whatsappUrl } from "@/lib/contact";
 
 const linkClass = "text-muted-foreground transition-colors hover:text-foreground";
+const iconLinkClass =
+  "flex size-11 items-center justify-center rounded-xl border border-border bg-card text-foreground transition-colors hover:border-primary-glow hover:text-primary";
 const headingClass = "text-xs font-semibold uppercase tracking-[0.22em] text-foreground";
 
 export function Footer() {
@@ -46,37 +50,31 @@ export function Footer() {
 
         <div>
           <h2 className={headingClass}>Contact</h2>
-          <dl className="mt-5 space-y-3 text-sm">
-            <div>
-              <dt className="text-muted-foreground">Email</dt>
-              <dd className="mt-0.5 wrap-anywhere">
-                {mailtoUrl ? (
-                  <a href={mailtoUrl} className="text-foreground transition-colors hover:text-cyan">
-                    {contactEmail}
-                  </a>
-                ) : (
-                  <span className="text-muted-foreground">Coming soon</span>
-                )}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted-foreground">WhatsApp</dt>
-              <dd className="mt-0.5">
-                {whatsappUrl ? (
-                  <a
-                    href={whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-foreground transition-colors hover:text-cyan"
-                  >
-                    {contactWhatsApp}
-                  </a>
-                ) : (
-                  <span className="text-muted-foreground">Coming soon</span>
-                )}
-              </dd>
-            </div>
-          </dl>
+          <ul className="mt-5 flex gap-3">
+            {whatsappUrl ? (
+              <li>
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Message us on WhatsApp"
+                  className={iconLinkClass}
+                >
+                  <WhatsAppIcon className="size-5" />
+                </a>
+              </li>
+            ) : null}
+            {mailtoUrl ? (
+              <li>
+                <a href={mailtoUrl} aria-label="Send us an email" className={iconLinkClass}>
+                  <Mail aria-hidden="true" className="size-5" />
+                </a>
+              </li>
+            ) : null}
+          </ul>
+          <a href="#contact" className={`mt-4 inline-block text-sm ${linkClass}`}>
+            Send us a message
+          </a>
         </div>
       </div>
 

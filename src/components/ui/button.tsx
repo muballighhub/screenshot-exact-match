@@ -16,9 +16,11 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        hero: "bg-primary text-primary-foreground shadow-glow transition-all hover:-translate-y-0.5 hover:bg-primary-glow",
+        hero: "bg-primary text-primary-foreground shadow-glow transition-all hover:-translate-y-0.5 hover:bg-primary/90",
+        whatsapp:
+          "bg-whatsapp text-primary-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:bg-whatsapp/90",
         outlineLight:
-          "border border-border bg-surface/70 text-foreground transition-all hover:-translate-y-0.5 hover:border-primary-glow hover:bg-card",
+          "border border-input bg-card text-foreground transition-all hover:-translate-y-0.5 hover:border-primary-glow",
       },
       size: {
         default: "h-9 px-4 py-2",
