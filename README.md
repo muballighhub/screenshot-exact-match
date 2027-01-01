@@ -84,20 +84,16 @@ left as `""`, the site shows "coming soon" for it instead of a broken link.
 In Lovable, connect the project to GitHub (GitHub button in the editor). Every change is
 then committed to your repository, and the code there runs without Lovable.
 
-## Deploying to Render
+## Deploying with GitHub Actions
 
-1. In Render, choose **New > Static Site** and select the GitHub repository.
-2. Use these settings:
+The workflow in `.github/workflows/deploy.yml` builds the site and deploys it to GitHub
+Pages whenever changes are pushed to `main`. It can also be started manually from the
+repository's **Actions** tab. The workflow publishes `dist/client` and configures the
+correct base path for the repository, so local development continues to use `/`.
 
-   | Setting           | Value                          |
-   | ----------------- | ------------------------------ |
-   | Build command     | `npm install && npm run build` |
-   | Publish directory | `dist/client`                  |
-
-3. Deploy. No environment variables, rewrite rules or secrets are needed: the site is one
-   page and its menu links scroll within that page.
-
-Note that the publish directory is `dist/client`, not `dist`.
+Before the first run, enable Pages in **Settings > Pages** and select **GitHub Actions** as
+the deployment source. The published URL is shown in the deployment job and under
+**Settings > Pages**.
 
 ## Still to add
 
