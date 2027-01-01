@@ -42,7 +42,7 @@ export function Hero() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="hero" size="xl">
               <a href="#contact">
-                Let's Talk
+                Contact Our Team
                 <ArrowRight />
               </a>
             </Button>

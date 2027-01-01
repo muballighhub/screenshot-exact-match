@@ -77,7 +77,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <Button asChild variant="hero" className="hidden h-10 rounded-lg px-5 sm:inline-flex">
-            <a href="#contact">Let's Talk</a>
+            <a href="#contact">Contact Our Team</a>
           </Button>
           <button
             type="button"
@@ -126,7 +126,7 @@ export function Navbar() {
           </ul>
           <Button asChild variant="hero" size="xl" className="mt-5 w-full">
             <a href="#contact" onClick={() => setOpen(false)}>
-              Let's Talk
+              Contact Our Team
             </a>
           </Button>
         </nav>
