@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- **One static page.** The site is a single prerendered route (`src/routes/index.tsx`) whose menu links are in-page hash anchors; no backend, auth, database or server functions. Why: it must deploy as static files on Render (`dist/client`) and run without Lovable.
+- **Business details live in `src/config/siteConfig.ts`.** Components never hard-code contact details, navigation or brand lines; links are built in `src/lib/contact.ts`. Why: the owner updates details in one place.
+- **One section per file in `src/components/`**, composed in `src/routes/index.tsx`. Why: matches the structure the owner asked for.
+- **Motion is CSS only** (utilities in `src/styles.css`), guarded by `prefers-reduced-motion`; no animation libraries. Why: performance and minimal dependencies.
